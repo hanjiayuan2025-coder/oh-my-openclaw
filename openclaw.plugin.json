@@ -1,31 +1,26 @@
 {
-    "id": "oh-my-openclaw",
-    "skills": [
-        "./skills"
-    ],
-    "configSchema": {
-        "type": "object",
-        "additionalProperties": false,
-        "properties": {
-            "teamStages": {
-                "type": "array",
-                "description": "Custom team pipeline stages",
-                "items": {
-                    "type": "string"
-                },
-                "default": [
-                    "plan",
-                    "prd",
-                    "exec",
-                    "verify",
-                    "fix"
-                ]
-            },
-            "maxSubagents": {
-                "type": "number",
-                "description": "Maximum concurrent subagents for team mode",
-                "default": 4
-            }
-        }
+  "id": "oh-my-openclaw",
+  "skills": ["./skills/agents", "./skills/modes"],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "defaultComplexity": {
+        "type": "string",
+        "description": "Default agent complexity level: high, medium, or low",
+        "enum": ["high", "medium", "low"],
+        "default": "medium"
+      },
+      "maxParallelAgents": {
+        "type": "number",
+        "description": "Maximum parallel agents for ultrapilot/swarm modes",
+        "default": 4
+      },
+      "ecoMode": {
+        "type": "boolean",
+        "description": "Enable automatic model routing for cost optimization",
+        "default": false
+      }
     }
+  }
 }
