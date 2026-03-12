@@ -1,0 +1,33 @@
+{
+    "name": "oh-my-openclaw",
+    "version": "1.0.0",
+    "description": "Multi-agent orchestration for OpenClaw. Inspired by oh-my-claudecode.",
+    "type": "module",
+    "main": "index.ts",
+    "openclaw": {
+        "extensions": [
+            "./index.ts"
+        ],
+        "install": {
+            "npmSpec": "oh-my-openclaw",
+            "localPath": "extensions/oh-my-openclaw",
+            "defaultChoice": "local"
+        }
+    },
+    "keywords": [
+        "openclaw",
+        "multi-agent",
+        "orchestration",
+        "ai",
+        "automation"
+    ],
+    "author": "hanjiayuan",
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/hanjiayuan/oh-my-openclaw.git"
+    },
+    "dependencies": {
+        "zod": "^4.3.6"
+    }
+}

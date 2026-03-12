@@ -1,0 +1,31 @@
+{
+    "id": "oh-my-openclaw",
+    "skills": [
+        "./skills"
+    ],
+    "configSchema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+            "teamStages": {
+                "type": "array",
+                "description": "Custom team pipeline stages",
+                "items": {
+                    "type": "string"
+                },
+                "default": [
+                    "plan",
+                    "prd",
+                    "exec",
+                    "verify",
+                    "fix"
+                ]
+            },
+            "maxSubagents": {
+                "type": "number",
+                "description": "Maximum concurrent subagents for team mode",
+                "default": 4
+            }
+        }
+    }
+}
